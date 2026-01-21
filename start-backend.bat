@@ -1,0 +1,9 @@
+@echo off
+echo Starting Django Backend...
+cd backend
+call venv\Scripts\activate.bat
+echo Running migrations...
+python manage.py migrate
+echo Starting server...
+python manage.py runserver
+pause
